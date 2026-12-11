@@ -87,3 +87,7 @@ Course: Principles of Communication (ECN302)
 ![Packet and LCD output](docs/media/cognitive-radio-packet-and-lcd.png)
 
 ![Channel results](docs/media/cognitive-radio-channel-results.jpeg)
+
+## Pairing the boards
+
+The MAC-address setup and the test order are written in [docs/PAIRING_AND_TESTING.md](docs/PAIRING_AND_TESTING.md).
