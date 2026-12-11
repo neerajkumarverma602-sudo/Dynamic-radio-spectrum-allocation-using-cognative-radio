@@ -124,3 +124,12 @@ The project report covers the background of Cognitive Radio, channel scoring, ha
 **Course:** Principles of Communication (ECN302)  
 **Department:** Electrical and Electronics & Communication Engineering, DIT University, Dehradun
 
+## Hardware and architecture
+
+This photo shows the NodeMCU/ESP8266 hardware with the LCD and DHT11 used in my setup.
+
+![Cognitive radio hardware](docs/media/cognitive-radio-hardware.webp)
+
+The following image is the conceptual architecture and working diagram I prepared for the project. It labels the controller as ESP32, while the implemented repository hardware uses NodeMCU ESP8266, so the diagram is included as a conceptual reference.
+
+![Cognitive radio architecture](docs/media/cognitive-radio-architecture.webp)
