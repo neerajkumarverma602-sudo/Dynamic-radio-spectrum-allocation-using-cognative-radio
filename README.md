@@ -133,3 +133,17 @@ This photo shows the NodeMCU/ESP8266 hardware with the LCD and DHT11 used in my 
 The following image is the conceptual architecture and working diagram I prepared for the project. It labels the controller as ESP32, while the implemented repository hardware uses NodeMCU ESP8266, so the diagram is included as a conceptual reference.
 
 ![Cognitive radio architecture](docs/media/cognitive-radio-architecture.webp)
+
+## Additional diagrams and hardware photos from the B.Tech project report
+
+These additional images are from the project report and show the hardware, wiring, system flow and recorded outputs.
+
+![Cognitive radio data flow](docs/media/cognitive-radio-data-flow.png)
+
+![Cognitive radio wiring diagram](docs/media/cognitive-radio-wiring-diagram.png)
+
+![Cognitive radio channel decision](docs/media/cognitive-radio-channel-decision.png)
+
+![Cognitive radio packet and LCD output](docs/media/cognitive-radio-packet-and-lcd.png)
+
+![Cognitive radio channel results](docs/media/cognitive-radio-channel-results.jpeg)
