@@ -53,7 +53,7 @@ In my setup, the transmitter scans Wi-Fi channels 1, 6 and 11, compares the netw
 | GND | GND |
 | VCC | Supply supported by the LCD backpack |
 
-The receiver firmware uses I²C address `0x27). Some LCD backpacks use `0x3F`. ESP8266 GPIO operates at 3.3 V, so check the LCD backpack's I²C signal voltage and use level shifting when required.
+The receiver firmware uses I²C address `0x27`. Some LCD backpacks use `0x3F`. ESP8266 GPIO operates at 3.3 V, so check the LCD backpack's I²C signal voltage and use level shifting when required.
 
 ## Channel-selection method
 
@@ -147,3 +147,9 @@ These additional images are from the project report and show the hardware, wirin
 ![Cognitive radio packet and LCD output](docs/media/cognitive-radio-packet-and-lcd.png)
 
 ![Cognitive radio channel results](docs/media/cognitive-radio-channel-results.jpeg)
+
+## Reproducibility notes
+
+The firmware supports the three candidate Wi-Fi channels used in this prototype: 1, 6 and 11. Upload the receiver and transmitter sketches to separate NodeMCU ESP8266 boards, exchange their MAC addresses in the sketches, and keep the receiver Serial Monitor closed when MATLAB opens the same serial port.
+
+The channel score and hysteresis values are experimental parameters, not universal radio-performance limits. Repeat the test in the same environment if you want comparable observations, and record the board type, distance, access-point environment and serial logs with the results.
