@@ -1,8 +1,8 @@
 # Dynamic Radio Spectrum Allocation Using Cognitive Radio
 
-This project explores how a wireless system can observe nearby Wi-Fi networks, compare available channels and choose a suitable channel for communication. The prototype brings together two NodeMCU ESP8266 boards, ESP-NOW communication, a DHT11 sensor, an I²C LCD and a MATLAB live dashboard.
+I built this project to study dynamic spectrum allocation using cognitive-radio ideas. I used two NodeMCU ESP8266 boards, ESP-NOW, a DHT11 sensor, an I²C LCD and a MATLAB live dashboard.
 
-The main idea is simple: the transmitter checks Wi-Fi channels 1, 6 and 11, evaluates the networks it can see and selects a preferred channel. When a change is needed, the transmitter and receiver coordinate the transition so that communication can continue on the selected channel.
+In my setup, the transmitter scans Wi-Fi channels 1, 6 and 11, compares the networks it detects and selects a suitable channel. When the selected channel changes, both boards coordinate the switch so that communication can continue.
 
 ## Project at a glance
 
